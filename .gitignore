@@ -1,0 +1,10 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Julia
+*.jl.cov
+*.jl.mem
+
+# OS
+Thumbs.db
+.DS_Store
